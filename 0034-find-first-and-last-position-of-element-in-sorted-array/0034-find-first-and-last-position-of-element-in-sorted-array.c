@@ -1,6 +1,8 @@
 /**
  * Note: The returned array must be malloced, assume caller calls free().
  */
+#include <stdlib.h>
+
 int* searchRange(int* nums, int numsSize, int target, int* returnSize) {
     int low = 0;
     int hight = numsSize - 1;
